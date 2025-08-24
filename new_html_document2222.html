@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhaimin Haq | Web Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Roboto', sans-serif; background: #0a0a0a; color: #ffffff; line-height: 1.6; }
+    a { color: inherit; text-decoration: none; }
+    section { padding: 80px 20px; }
+    nav { position: fixed; top: 0; width: 100%; background: rgba(0,0,0,0.85); display: flex; justify-content: space-between; align-items: center; padding: 20px 50px; z-index: 1000; }
+    nav .logo { font-family: 'Orbitron', sans-serif; font-size: 1.5rem; color: #00f0ff; }
+    nav ul { display: flex; gap: 25px; list-style: none; }
+    nav ul li:hover a { color: #00f0ff; transition: 0.3s; }
+    #hero { display: flex; flex-direction: column; justify-content: center; align-items: center; height: 100vh; text-align: center; background: linear-gradient(135deg, #1f1f1f, #0a0a0a); }
+    #hero h1 { font-family: 'Orbitron', sans-serif; font-size: 3rem; margin-bottom: 20px; color: #00f0ff; }
+    #hero p { font-size: 1.2rem; margin-bottom: 30px; color: #aaa; }
+    #hero .btn { background: #00f0ff; color: #0a0a0a; padding: 15px 30px; border-radius: 50px; font-weight: bold; transition: 0.3s; }
+    #hero .btn:hover { background: #00c2cc; }
+    #about { display: flex; flex-direction: column; align-items: center; max-width: 900px; margin: auto; text-align: center; }
+    #about h2 { font-family: 'Orbitron', sans-serif; font-size: 2rem; color: #00f0ff; margin-bottom: 20px; }
+    #about p { font-size: 1.1rem; color: #ccc; }
+    #skills { background: #111; text-align: center; }
+    #skills h2 { font-family: 'Orbitron', sans-serif; font-size: 2rem; color: #00f0ff; margin-bottom: 40px; }
+    .skills-container { display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; }
+    .skill { background: #1f1f1f; padding: 20px 30px; border-radius: 15px; min-width: 120px; transition: 0.3s; }
+    .skill:hover { background: #00f0ff; color: #0a0a0a; }
+    #contact { text-align: center; }
+    #contact h2 { font-family: 'Orbitron', sans-serif; font-size: 2rem; color: #00f0ff; margin-bottom: 20px; }
+    #contact p { margin-bottom: 20px; }
+    #contact a { display: inline-block; background: #00f0ff; color: #0a0a0a; padding: 12px 25px; border-radius: 50px; font-weight: bold; transition: 0.3s; }
+    #contact a:hover { background: #00c2cc; }
+    footer { text-align: center; padding: 20px; color: #777; background: #111; }
+    @media(max-width:768px){ nav { flex-direction: column; padding: 20px; } #hero h1 { font-size: 2.2rem; } #hero p { font-size: 1rem; } .skills-container { flex-direction: column; } }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Muhaimin Haq</div>
+    <ul>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="hero">
+    <h1>Hello, I'm Muhaimin Haq</h1>
+    <p>Professional Web Developer | Modern & Interactive Websites</p>
+    <a href="#contact" class="btn">Get in Touch</a>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I'm Muhaimin Haq, a passionate web developer focused on building modern, responsive, and interactive websites. I specialize in creating seamless user experiences using HTML, CSS, JavaScript, and modern web technologies. My goal is to craft professional websites that stand out and leave a lasting impression.</p>
+  </section>
+
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills-container">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">React</div>
+      <div class="skill">GitHub</div>
+      <div class="skill">Responsive Design</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Interested in working together? Feel free to reach out!</p>
+    <a href="mailto:muhaimin@example.com">Email Me</a>
+  </section>
+
+  <footer>
+    &copy; 2025 Muhaimin Haq. All Rights Reserved.
+  </footer>
+
+  <!-- Fix GitHub Pages 404 -->
+  <script>
+    if (window.location.pathname !== '/') {
+      window.location.href = '/';
+    }
+  </script>
+
+</body>
+</html>
